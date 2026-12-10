@@ -56,3 +56,36 @@
 .hand-note { top: -26px; left: -30px; }
 @media (max-width: 980px) { .stamp { bottom: 8px; right: -8px; } .hand-note { top: -18px; left: 0; } }
 @media (max-width: 980px) { .hand-note, .hand-note2 { display: none; } }
+
+/* ---- goal list icons v3: small round icons ---- */
+.goal-btn { grid-template-columns: 38px minmax(0,1fr) 20px; }
+.goal-btn .gi { width: 38px; height: 38px; border-radius: 50%; display: grid !important; place-items: center; border: 1.5px solid transparent; }
+.goal-btn .gi svg { width: 18px !important; height: 18px !important; }
+.goal-btn:nth-child(1) .gi { background: #E3F6EA; color: #137333; }
+.goal-btn:nth-child(2) .gi { background: #FDE7E2; color: #B23A26; }
+.goal-btn:nth-child(3) .gi { background: #E5EEFC; color: #1D4ED8; }
+.goal-btn:nth-child(4) .gi { background: #FBE4F1; color: #B0236F; }
+.goal-btn:nth-child(5) .gi { background: #EEE8FC; color: #5B34C9; }
+.goal-btn.on .gi { background: var(--marigold) !important; color: var(--ink) !important; border-color: var(--ink); box-shadow: 2px 2px 0 var(--ink); }
+.goal-btn { align-items: center; }
+.goal-btn.on { align-items: start; } .goal-btn.on .gi, .goal-btn.on .chev { margin-top: 2px; }
+
+/* ---- Instagram professional dashboard ---- */
+.igi { background: #fff; color: #000; font-size: 12px; }
+.igi-head { display: grid; grid-template-columns: 24px 1fr 24px; align-items: center; padding: 6px 12px 10px; font-size: 14px; border-bottom: 1px solid #EFEFEF; }
+.igi-head span:first-child { font-size: 22px; line-height: 1; } .igi-head b { text-align: center; font-weight: 700; }
+.igi-who { display: flex; gap: 10px; align-items: center; padding: 10px 12px; }
+.igi-who .ring { width: 38px; height: 38px; border-radius: 50%; padding: 2px; background: linear-gradient(45deg,#F9CE34,#EE2A7B,#6228D7); }
+.igi-who .ring div { width: 100%; height: 100%; border-radius: 50%; border: 2px solid #fff; background: #13213C; color: #F2A20C; display: grid; place-items: center; font-weight: 800; font-size: 11px; }
+.igi-who b { display: block; font-size: 13px; } .igi-who small { color: #737373; font-size: 11px; }
+.igi-card { margin: 0 12px 8px; border: 1px solid #EFEFEF; border-radius: 12px; padding: 9px 12px; display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; }
+.igi-card span { color: #262626; } .igi-card b { font-size: 13px; } .igi-card em { font-style: normal; color: #0A7B34; font-weight: 600; font-size: 11px; }
+.igi-card.big { grid-template-columns: auto 1fr; align-items: end; gap: 14px; padding: 12px; }
+.igi-card.big small { color: #737373; font-size: 11px; display: block; }
+.igi-card.big b { font-size: 22px; display: block; line-height: 1.15; }
+.igi-card.big .up { color: #0A7B34; font-size: 11px; font-weight: 600; display: block; height: 14px; }
+.igi-chart { display: flex; align-items: flex-end; gap: 5px; height: 58px; }
+.igi-chart i { flex: 1; height: var(--h); background: linear-gradient(180deg, #D300C5, #FF7A00); border-radius: 3px 3px 0 0; transform-origin: bottom; animation: growbar 1.2s ease-out both; }
+.igi-chart i:nth-child(2){animation-delay:.08s}.igi-chart i:nth-child(3){animation-delay:.16s}.igi-chart i:nth-child(4){animation-delay:.24s}.igi-chart i:nth-child(5){animation-delay:.32s}.igi-chart i:nth-child(6){animation-delay:.4s}.igi-chart i:nth-child(7){animation-delay:.48s}
+@keyframes growbar { from { transform: scaleY(0); } }
+.igi-days { display: flex; justify-content: space-between; padding: 0 14px; color: #A0A0A0; font-size: 10px; }
