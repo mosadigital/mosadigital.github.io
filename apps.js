@@ -161,15 +161,18 @@
     add(); setInterval(add, 2300);
   }));
 
-  /* ---------- Timeline progress line ---------- */
-  document.querySelectorAll('[data-timeline]').forEach(tl => {
-    const steps = tl.querySelectorAll('.tl-step');
-    const upd = () => {
-      const r = tl.getBoundingClientRect(), vh = innerHeight;
-      const p = Math.max(0, Math.min(1, (vh * 0.6 - r.top) / r.height));
-      tl.style.setProperty('--p', p);
-      steps.forEach(s => { const sr = s.getBoundingClientRect(); s.classList.toggle('lit', sr.top < vh * 0.65); });
+  /* ---------- Goal picker: one phone, switching screens ---------- */
+  document.querySelectorAll('[data-picker]').forEach(pk => {
+    const btns = pk.querySelectorAll('.goal-btn'), screens = pk.querySelectorAll('.phone-stage .scr-frame');
+    const DUR = 7000; let i = 0, timer = null, auto = true;
+    const show = n => {
+      i = n;
+      btns.forEach((b, k) => { b.classList.toggle('on', k === n); b.classList.toggle('hold', !auto); b.setAttribute('aria-selected', k === n); });
+      screens.forEach((s, k) => s.classList.toggle('on', k === n));
     };
-    addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd();
+    btns.forEach((b, k) => b.addEventListener('click', () => { auto = false; clearInterval(timer); show(k); }));
+    pk.style.setProperty('--dur', DUR / 1000 + 's');
+    show(0);
+    whenVisible(pk, () => { timer = setInterval(() => { if (auto) show((i + 1) % btns.length); }, DUR); });
   });
 })();
