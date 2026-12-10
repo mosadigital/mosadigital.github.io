@@ -238,3 +238,44 @@
 .msg { font-size: 12.5px; }
 .flow-card .wa-head .icons { display: none; }
 @media (max-width: 480px) { .gallery { grid-template-columns: repeat(2, minmax(0,1fr)) !important; gap: 12px !important; } .gallery figcaption { font-size: .78rem; } }
+
+/* ---- services picker v2: one tidy card of rows ---- */
+#services .sec-head h2 { max-width: 14ch; }
+.picker { grid-template-columns: minmax(0,1fr) 300px; gap: 56px; }
+.goal-list { gap: 0; background: var(--paper); border: 2px solid var(--ink); border-radius: 18px; overflow: hidden; box-shadow: 5px 5px 0 var(--ink); }
+.goal-btn { display: grid; grid-template-columns: 40px minmax(0,1fr) 20px; gap: 14px; align-items: center; border: 0; border-radius: 0; border-bottom: 1px solid var(--line); padding: 16px 20px; }
+.goal-btn:last-child { border-bottom: 0; }
+.goal-btn .gi { width: 40px; height: 40px; border-radius: 10px; background: var(--cream-2); display: grid; place-items: center; color: var(--ink); transition: background .25s; }
+.goal-btn .gt b { font-size: 1.05rem; }
+.goal-btn .chev { font-size: 1.4rem; color: var(--muted); transition: transform .25s; }
+.goal-btn.on { background: #FFF6E0; border-color: var(--line); box-shadow: inset 4px 0 0 var(--marigold); }
+.goal-btn.on .gi { background: var(--marigold); }
+.goal-btn.on .chev { transform: rotate(90deg); color: var(--ink); }
+.goal-btn.on span, .goal-btn.on small { display: block; }
+.goal-btn .gt span { font-size: .9rem; }
+.phone-stage { height: 400px; }
+.also { margin-top: 18px; }
+
+/* ---- pricing receipt ---- */
+.price { align-items: center; }
+.receipt { background: #FFFEFA; color: #1F2430; font-family: "SF Mono", Menlo, Consolas, "Courier New", monospace; font-size: 13px; line-height: 1.45; padding: 24px 22px 30px; max-width: 360px; width: 100%; justify-self: end; transform: rotate(1.5deg); box-shadow: 0 18px 30px rgba(0,0,0,.35);
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom/14px 50% repeat-x, linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat;
+          mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom/14px 50% repeat-x, linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat; }
+.r-head { text-align: center; display: grid; gap: 1px; padding-bottom: 12px; border-bottom: 1px dashed #9AA0AA; }
+.r-head b { letter-spacing: .2em; font-size: 15px; } .r-head span { color: #6B7280; font-size: 11.5px; }
+.r-meta { display: flex; justify-content: space-between; color: #6B7280; font-size: 11.5px; padding: 8px 0; border-bottom: 1px dashed #9AA0AA; margin-bottom: 6px; }
+.r-row { display: flex; justify-content: space-between; gap: 14px; padding: 5px 0; }
+.r-row small { display: block; color: #8A909A; font-size: 10.5px; }
+.r-row b { font-weight: 600; white-space: nowrap; text-align: right; }
+.r-total { display: flex; justify-content: space-between; font-weight: 800; font-size: 16px; margin-top: 8px; padding: 10px 0; border-top: 1px dashed #9AA0AA; border-bottom: 3px double #1F2430; }
+.r-foot { text-align: center; color: #6B7280; font-size: 11.5px; margin-top: 14px; }
+.r-bar { height: 34px; margin: 12px auto 0; width: 80%; background: repeating-linear-gradient(90deg, #1F2430 0 2px, transparent 2px 4px, #1F2430 4px 5px, transparent 5px 8px, #1F2430 8px 11px, transparent 11px 12px); }
+
+@media (max-width: 980px) {
+  .picker { grid-template-columns: minmax(0,1fr); }
+  .receipt { justify-self: center; transform: none; margin-top: 8px; }
+}
+@media (max-width: 560px) {
+  .goal-btn { grid-template-columns: 34px minmax(0,1fr) 16px; gap: 12px; padding: 13px 14px; }
+  .goal-btn .gi { width: 34px; height: 34px; }
+}
