@@ -179,3 +179,114 @@ section.block { padding: 80px 0; }
 #pricing { padding-top: 40px; }
 .sec-head { margin-bottom: 40px; }
 @media (max-width: 760px) { section.block { padding: 60px 0; } #pricing { padding-top: 24px; } }
+
+/* ================= Compact mobile ================= */
+@media (max-width: 640px) {
+  body { font-size: 15px; line-height: 1.55; }
+  .wrap { padding: 0 16px; }
+  section.block { padding: 44px 0; }
+  #pricing { padding-top: 8px; }
+  .sec-head { margin-bottom: 22px; gap: 8px; }
+  .sec-head p { font-size: .92rem; }
+  h2, .ba-sec h2 { font-size: 1.65rem !important; }
+  .label { font-size: .72rem; margin-bottom: 8px; }
+  .nav { height: 60px; } .brand { font-size: 1.05rem; } .brand-mark { width: 30px; height: 30px; }
+  .nav-links .btn { padding: 8px 14px; font-size: .85rem; }
+  .btn { padding: 12px 18px; font-size: .92rem; }
+
+  /* hero */
+  .hero { padding: 28px 0 36px; }
+  .hero h1 { font-size: 2.15rem; }
+  .eyebrow { font-size: .72rem; }
+  .rotline { font-size: 1.05rem; margin-bottom: 14px; }
+  .hero .lead { font-size: .95rem; margin-bottom: 18px; }
+  .actions { gap: 10px; } .actions .btn { flex: 1; justify-content: center; padding: 12px 10px; }
+  .small-print { font-size: .78rem; }
+  .hero-grid { gap: 30px; }
+  .feed-wrap { max-width: 270px; }
+  .feed-cta { font-size: .76rem; padding: 9px 10px; } .feed-cta i { padding: 5px 9px; }
+  .feed-top { padding: 9px 11px; }
+  .hero-deco .blob { width: 220px; height: 220px; margin-left: -110px; }
+
+  /* platform strip: one swipeable row */
+  .strip .wrap { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; gap: 22px; padding-top: 12px; padding-bottom: 12px; font-size: .85rem; scrollbar-width: none; }
+  .strip .wrap::-webkit-scrollbar { display: none; }
+  .strip .wrap > span { white-space: nowrap; flex-shrink: 0; }
+
+  /* before / after */
+  .ba-grid { gap: 24px; }
+  .ba-sec .note { padding: 18px; }
+  .ba-sec .note p:nth-of-type(2) { display: none; }
+  .ba-sec .note p { font-size: .9rem; }
+  .ba { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .ba .note-s { grid-column: 1 / -1; }
+  .bcard { padding: 14px; box-shadow: 4px 4px 0 var(--ink); }
+  .bcard .t { font-size: .62rem; } .bcard h3 { font-size: .95rem; margin: 4px 0 8px; }
+  .bcard .nums { gap: 12px; } .bcard .nums b { font-size: 1.35rem; } .bcard .nums small { font-size: .7rem; }
+
+  /* services */
+  .goal-btn { padding: 11px 12px; gap: 10px; grid-template-columns: 32px minmax(0,1fr) 14px; }
+  .goal-btn .gi { width: 32px; height: 32px; } .goal-btn .gi svg { width: 15px !important; height: 15px !important; }
+  .goal-btn .gt b { font-size: .95rem; } .goal-btn .gt span { font-size: .82rem; } .goal-btn small { font-size: .74rem; }
+  .also { font-size: .82rem; margin-top: 12px; }
+  .picker { gap: 22px; }
+  .phone-stage { height: 340px; max-width: 260px; }
+  .phone-stage .map { height: 200px; }
+  .live-pill { font-size: .7rem; padding: 3px 9px; }
+  .stage-deco .blob { width: 220px; height: 220px; margin-left: -110px; }
+
+  /* sample work */
+  .gallery { gap: 12px !important; }
+  .gallery figcaption { padding: 9px 10px !important; font-size: .74rem; }
+  .gallery figcaption b { font-size: .85rem; }
+  .gallery figure::before { width: 48px; height: 14px; margin-left: -24px; top: -7px; }
+
+  /* how I work */
+  .work-grid { gap: 22px; }
+  .work-grid .scr-frame.wa { height: 360px; max-width: 280px; }
+  .why-phone .blob.b2 { width: 200px; height: 230px; margin-left: -100px; }
+  .compare th, .compare td { padding: 8px 7px; font-size: .74rem; line-height: 1.35; }
+  .compare thead th { font-size: .78rem; }
+
+  /* how it works: two per row */
+  .flow { grid-template-columns: 1fr 1fr !important; gap: 16px 12px; }
+  .flow-card { padding: 8px; box-shadow: 3px 3px 0 var(--ink); }
+  .flow-card .scr-frame { height: 130px; font-size: 9.5px; }
+  .flow-card .wa-head { padding: 5px 7px; } .flow-card .wa-head .pic { width: 20px; height: 20px; font-size: 9px; } .flow-card .wa-head b { font-size: 10.5px; }
+  .flow-card .wa-input { display: none; }
+  .flow-card .msg { font-size: 9.5px; }
+  .flow-card .doc-top { padding: 6px 8px; font-size: 10px; } .flow-card .doc-page { margin: 5px; padding: 7px; } .flow-card .doc-page h4 { font-size: 10.5px; } .flow-card .fix { font-size: 9.5px; margin-top: 4px; }
+  .flow-card .am-top { font-size: 10.5px; } .flow-card .am-tabs { display: none; } .flow-card .am-row { padding: 6px 8px; font-size: 9.5px; grid-template-columns: 24px 1fr auto; } .flow-card .status { font-size: 9px; }
+  .flow-card .lock .clock { font-size: 20px; } .flow-card .lock .dt { font-size: 9px; } .flow-card .lnotif { padding: 5px 7px; } .flow-card .lnotif p, .flow-card .lnotif b { font-size: 9.5px; } .flow-card .lnotif .ic { width: 18px; height: 18px; font-size: 9px; }
+  .flow-when { font-size: .62rem; margin: 9px 0 4px; }
+  .flow-card h3 { font-size: .9rem; } .flow-card p { font-size: .76rem; line-height: 1.4; }
+  .flow-num { width: 26px; height: 26px; font-size: .8rem; top: -11px; left: -8px; }
+
+  /* pricing */
+  .price { padding: 26px 18px; gap: 22px; }
+  .price h2 { font-size: 1.55rem !important; } .price p { font-size: .9rem; }
+  .perks li { font-size: .76rem; padding: 4px 9px; }
+  .receipt-wrap { max-width: 280px; }
+  .receipt { font-size: 11px; padding: 18px 16px 24px; }
+  .r-head b { font-size: 13px; } .r-total { font-size: 13.5px; } .r-bar { height: 26px; }
+  .stamp { width: 64px; height: 64px; font-size: 1.1rem; }
+
+  /* faq + audit */
+  .faq summary { font-size: 1rem; } .faq details { padding: 14px 0; } .faq p { font-size: .9rem; }
+  .audit { gap: 26px; } .audit h2 { font-size: 1.65rem; }
+  .contact li { padding: 8px 0; }
+  .form { padding: 18px; gap: 12px; box-shadow: 5px 5px 0 var(--ink); }
+  .form input, .form select { padding: 10px 12px; }
+  .form-top b { font-size: 1rem; }
+  .dp2 { display: none; }
+  footer { font-size: .85rem; }
+}
+@media (max-width: 640px) {
+  .flow { grid-template-columns: minmax(0,1fr) minmax(0,1fr) !important; }
+  .flow-card { min-width: 0; }
+  .live-pill { top: -14px; right: 50%; transform: translateX(50%); }
+  .contact { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 10px 14px; }
+  .contact li { padding: 4px 0 4px 10px; font-size: .85rem; overflow-wrap: anywhere; }
+  .contact li small { font-size: .66rem; }
+}
+@media (max-width: 640px) { .bubble.wa, .hero-deco .dots-pat, .stage-deco .dots-pat { display: none; } .small-print { margin-bottom: 0; } }
