@@ -279,3 +279,10 @@
   .goal-btn { grid-template-columns: 34px minmax(0,1fr) 16px; gap: 12px; padding: 13px 14px; }
   .goal-btn .gi { width: 34px; height: 34px; }
 }
+
+/* fix: only the text spans open up on the selected row */
+.goal-btn.on span.gi, .goal-btn.on span.chev { display: grid; }
+.goal-btn .gt span, .goal-btn .gt small { display: none; }
+.goal-btn.on .gt span, .goal-btn.on .gt small { display: block; }
+.goal-btn .chev { display: grid; place-items: center; }
+.goal-btn.on .gi svg { width: 20px; height: 20px; }
