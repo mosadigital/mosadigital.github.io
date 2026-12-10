@@ -286,3 +286,7 @@
 .goal-btn.on .gt span, .goal-btn.on .gt small { display: block; }
 .goal-btn .chev { display: grid; place-items: center; }
 .goal-btn.on .gi svg { width: 20px; height: 20px; }
+/* chats scroll like the real app: newest at the bottom, older ones slide up out of view */
+.wa-body { justify-content: flex-end; }
+.wa-day { flex-shrink: 0; } .msg, .typing { flex-shrink: 0; }
+.work-grid .scr-frame.wa { height: 450px; }

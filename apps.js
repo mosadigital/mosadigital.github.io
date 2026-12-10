@@ -54,7 +54,7 @@
         m.className = 'msg anim ' + side;
         m.innerHTML = bold(text) + '<span class="meta">' + time + '</span>';
         body.appendChild(m);
-        while (body.scrollHeight > body.clientHeight && body.children.length > 2) body.children[1].remove();
+        while (body.children.length > 14) body.children[1].remove();
         await wait(reduce ? 50 : 650);
       }
       await wait(4500);
