@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Style options | Mosa Digital</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.pv { background:#000; color:#fff; padding:14px 24px; font-weight:700; position:sticky; top:72px; z-index:40; display:flex; gap:12px; align-items:center; }
+.pv span { background:var(--marigold); color:#000; border-radius:6px; padding:1px 10px; font-family:var(--head); }
+.pv small { color:#aaa; font-weight:500; }
+.opt { border-bottom: 8px solid #000; }
+
+/* ================= A. MENU CARD ================= */
+.menu { max-width: 860px; margin: 0 auto; background: var(--paper); border: 2px solid var(--ink); padding: 10px; }
+.menu-in { border: 1px solid var(--ink); padding: 44px 48px 36px; }
+.menu-title { text-align: center; margin-bottom: 30px; }
+.menu-title small { display: block; letter-spacing: .3em; text-transform: uppercase; font-size: .72rem; font-weight: 700; color: var(--marigold-d); }
+.menu-title h2 { font-family: "Fraunces", serif; font-weight: 700; font-size: clamp(2rem, 4.4vw, 2.8rem); letter-spacing: -.01em; margin: 6px 0; }
+.menu-title p { font-family: "Fraunces", serif; font-style: italic; color: var(--muted); }
+.menu-group { font-family: "Fraunces", serif; font-style: italic; font-size: 1.15rem; text-align: center; margin: 34px 0 14px; display: flex; align-items: center; gap: 14px; }
+.menu-group::before, .menu-group::after { content: ""; flex: 1; border-top: 1px solid var(--ink); }
+.item { padding: 14px 0; border-bottom: 1px dashed #D8CCB4; }
+.item:last-child { border-bottom: 0; }
+.item-row { display: flex; align-items: baseline; gap: 10px; }
+.item-row b { font-family: "Fraunces", serif; font-size: 1.22rem; font-weight: 700; white-space: nowrap; }
+.item-row i { flex: 1; border-bottom: 2px dotted #BFB194; transform: translateY(-5px); min-width: 20px; }
+.item-row span { font-size: .85rem; font-weight: 700; color: var(--marigold-d); white-space: nowrap; }
+.item p { color: var(--ink-2); font-size: .95rem; margin-top: 3px; max-width: 640px; }
+.item p em { color: var(--muted); font-style: normal; font-size: .85rem; display: block; }
+.menu-foot { text-align: center; margin-top: 28px; font-family: "Fraunces", serif; font-style: italic; color: var(--muted); font-size: .95rem; }
+
+.receipt { max-width: 420px; margin: 0 auto; background: #fff; padding: 30px 28px 36px; font-family: "SF Mono", Menlo, Consolas, monospace; font-size: .9rem; color: #222; box-shadow: 0 10px 30px rgba(19,33,60,.12); position: relative;
+  -webkit-mask: radial-gradient(circle 7px at 50% 100%, transparent 98%, #000) bottom/18px 100% repeat-x; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom/16px 51% repeat-x, linear-gradient(#000 0 0) top/100% 50% no-repeat; }
+.receipt h3 { font-family: inherit; text-align: center; font-size: 1rem; letter-spacing: .15em; }
+.receipt .c { text-align: center; color: #666; font-size: .8rem; margin-bottom: 14px; }
+.receipt hr { border: 0; border-top: 1px dashed #999; margin: 12px 0; }
+.rline { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; }
+.rline small { display: block; color: #777; font-size: .78rem; }
+.rline .d { white-space: nowrap; color: #555; }
+.rtotal { display: flex; justify-content: space-between; font-weight: 700; font-size: 1rem; }
+.a-how { display: grid; grid-template-columns: minmax(0,1fr) 420px; gap: 56px; align-items: center; margin-top: 80px; }
+.a-how h2 { font-family: "Fraunces", serif; font-size: clamp(1.9rem, 3.6vw, 2.6rem); margin-bottom: 14px; }
+.a-how p { color: var(--muted); }
+
+/* ================= B. REAL SCREENSHOTS ================= */
+.shots { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 30px; }
+.shot { background: #fff; padding: 12px 12px 16px; box-shadow: 0 2px 6px rgba(0,0,0,.08), 0 12px 28px rgba(19,33,60,.10); }
+.shot:nth-child(1) { transform: rotate(-1.2deg); } .shot:nth-child(2) { transform: rotate(.8deg); } .shot:nth-child(3) { transform: rotate(-.6deg); }
+.shot .img { aspect-ratio: 4 / 3; background-size: cover; background-position: center; border: 1px solid #eee; }
+.shot .img.ph { background: repeating-linear-gradient(45deg, #F4ECDC 0 12px, #FBF6EC 12px 24px); display: grid; place-items: center; text-align: center; color: var(--muted); font-size: .85rem; border: 2px dashed #CDBF9F; padding: 16px; }
+.shot .img.ph b { display: block; color: var(--ink); font-size: 1rem; margin-bottom: 4px; }
+.shot h3 { font-size: 1.05rem; margin: 14px 0 4px; }
+.shot p { color: var(--muted); font-size: .9rem; }
+.shot .tag { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; border-radius: 4px; padding: 2px 7px; margin-top: 8px; }
+.tag.real { background: #E6F4EA; color: #137333; } .tag.soon { background: #FFF1CF; color: #8A6D00; }
+.b-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 48px; margin-top: 64px; border-top: 2px solid var(--ink); }
+.b-list div { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.b-list b { font-family: var(--head); font-size: 1.15rem; display: block; }
+.b-list span { color: var(--muted); font-size: .95rem; }
+
+/* ================= C. HAND-MARKED ================= */
+.hand { font-family: "Caveat", cursive; color: #C0392B; font-weight: 700; line-height: 1.1; }
+.c-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px 64px; }
+.c-item { padding: 22px 0; border-bottom: 1px solid var(--line); position: relative; }
+.c-item h3 { font-size: 1.35rem; margin-bottom: 4px; display: inline-block; position: relative; }
+.c-item p { color: var(--muted); max-width: 440px; }
+.circled { position: relative; display: inline-block; }
+.circled svg { position: absolute; left: -12px; top: -10px; width: calc(100% + 24px); height: calc(100% + 20px); overflow: visible; pointer-events: none; }
+.underl { position: relative; display: inline-block; }
+.underl svg { position: absolute; left: -4px; bottom: -8px; width: calc(100% + 8px); height: 12px; overflow: visible; }
+.note-r { position: absolute; right: 0; top: 18px; font-size: 1.35rem; transform: rotate(-4deg); text-align: right; }
+.note-r svg { display: block; margin-left: auto; width: 60px; height: 30px; }
+.c-steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 28px; margin-top: 30px; }
+.c-step { border-top: 2px solid var(--ink); padding-top: 14px; }
+.c-step .hand { font-size: 1.6rem; color: var(--marigold-d); display: block; }
+.c-step h3 { font-size: 1.15rem; margin: 2px 0 6px; }
+.c-step p { color: var(--muted); font-size: .92rem; }
+.c-sign { margin-top: 44px; display: flex; align-items: center; gap: 16px; }
+.c-sign .hand { font-size: 2rem; color: var(--ink); }
+.c-sign small { color: var(--muted); }
+
+@media (max-width: 900px) {
+  .a-how, .c-grid { grid-template-columns: minmax(0,1fr); gap: 36px; }
+  .shots { grid-template-columns: minmax(0,1fr); }
+  .b-list { grid-template-columns: minmax(0,1fr); }
+  .c-steps { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .note-r { position: static; text-align: left; margin-top: 8px; transform: rotate(-2deg); }
+  .note-r svg { display: none; }
+}
+@media (max-width: 560px) {
+  .menu-in { padding: 28px 18px; }
+  .item-row { flex-wrap: wrap; } .item-row i { display: none; } .item-row span { width: 100%; }
+  .c-steps { grid-template-columns: minmax(0,1fr); }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="./"><span class="brand-mark">M</span>Mosa Digital</a>
+    <nav class="nav-links"><a href="#a">A · Menu card</a><a href="#b">B · Real screenshots</a><a href="#c">C · Hand-marked</a></nav>
+  </div>
+</header>
+<main>
+
+<!-- ======================= A ======================= -->
+<div class="opt" id="a">
+<div class="pv"><span>A</span>Menu card <small>services like a printed price menu, steps like a receipt</small></div>
+<section class="block">
+  <div class="wrap">
+    <div class="menu"><div class="menu-in">
+      <div class="menu-title"><small>Mosa Digital</small><h2>Services</h2><p>Pick one, or combine a few. Every price is agreed in writing after a free audit.</p></div>
+
+      <div class="menu-group">Ads that bring enquiries</div>
+      <div class="item"><div class="item-row"><b>WhatsApp &amp; call ads</b><i></i><span>Quote after free audit</span></div><p>People tap your ad and start a WhatsApp chat or call you directly.<em>Good for clinics, coaching centres, real estate, services</em></p></div>
+      <div class="item"><div class="item-row"><b>Lead form ads</b><i></i><span>Quote after free audit</span></div><p>People fill in name, phone and a few questions without leaving Facebook or Instagram.<em>Good for admissions, property, insurance, loans</em></p></div>
+      <div class="item"><div class="item-row"><b>Nearby customer ads</b><i></i><span>Quote after free audit</span></div><p>Ads shown only to people within a few kilometres of your shop.<em>Good for restaurants, salons, gyms, showrooms</em></p></div>
+      <div class="item"><div class="item-row"><b>Online sales ads</b><i></i><span>Quote after free audit</span></div><p>Product ads for likely buyers, and reminders to people who looked but didn't buy.<em>Good for online stores and home brands</em></p></div>
+
+      <div class="menu-group">Content &amp; growth</div>
+      <div class="item"><div class="item-row"><b>Ad designs &amp; reels</b><i></i><span>Included / add-on</span></div><p>Ad images, carousels and short videos made around your offer.</p></div>
+      <div class="item"><div class="item-row"><b>Instagram growth</b><i></i><span>Quote after free audit</span></div><p>Followers and profile visits from your city and age group.</p></div>
+      <div class="item"><div class="item-row"><b>Social media management</b><i></i><span>Monthly</span></div><p>A monthly post plan, posting and replies.</p></div>
+
+      <div class="menu-group">Also on the menu</div>
+      <div class="item"><div class="item-row"><b>Google Ads</b><i></i><span>Quote after free audit</span></div><p>Search and YouTube ads for people already looking for you.</p></div>
+      <div class="item"><div class="item-row"><b>Website or landing page</b><i></i><span>One-time</span></div><p>A fast one-page site like this one.</p></div>
+
+      <p class="menu-foot">Ad budget is paid by you directly to Meta or Google. No lock-in. Stop anytime.</p>
+    </div></div>
+
+    <div class="a-how">
+      <div><span class="label">How it works</span><h2>Your first week, itemised</h2><p>No surprises. This is exactly what happens after you message me, and when.</p></div>
+      <div class="receipt">
+        <h3>MOSA DIGITAL</h3><div class="c">Order: more enquiries<br>Customer: you</div>
+        <hr>
+        <div class="rline"><div>You message me<small>Business, city, Page link</small></div><span class="d">Day 1</span></div>
+        <div class="rline"><div>Free audit<small>What works, what I'd fix</small></div><span class="d">Day 2</span></div>
+        <div class="rline"><div>Setup &amp; launch<small>Tracking, ads, designs</small></div><span class="d">Day 3–5</span></div>
+        <div class="rline"><div>Ads go live<small>After Meta's review</small></div><span class="d">Day 5–7</span></div>
+        <div class="rline"><div>Weekly update<small>On WhatsApp, every Monday</small></div><span class="d">Mondays</span></div>
+        <hr>
+        <div class="rtotal"><span>Audit</span><span>₹0</span></div>
+        <div class="rtotal"><span>Lock-in</span><span>None</span></div>
+        <hr>
+        <div class="c">Thank you. Your phone should start ringing soon.</div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ======================= B ======================= -->
+<div class="opt" id="b">
+<div class="pv"><span>B</span>Real screenshots <small>actual work instead of drawn screens</small></div>
+<section class="block tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="label">Real work</span><h2>Not mock-ups. Things I've actually made.</h2></div>
+      <p>Everything here is real and live. New client results get added as they come in.</p>
+    </div>
+    <div class="shots">
+      <div class="shot"><div class="img" style="background-image:url(brand/cover-photo-v2.jpg)"></div><h3>Facebook Page, set up from zero</h3><p>Page, cover, bio, contact details and Business portfolio, done in a day.</p><span class="tag real">Real · live now</span></div>
+      <div class="shot"><div class="img" style="background-image:url(brand/post-were-live.jpg)"></div><h3>Launch post design</h3><p>Square post for Facebook and Instagram, with a clear offer and WhatsApp number.</p><span class="tag real">Real · posted</span></div>
+      <div class="shot"><div class="img ph"><div><b>First campaign results</b>Your Ads Manager screenshot goes here, with the business name blurred</div></div><h3>Results from a real campaign</h3><p>Spend, enquiries and cost per enquiry, straight from Ads Manager.</p><span class="tag soon">Coming soon</span></div>
+    </div>
+    <div class="b-list">
+      <div><b>WhatsApp &amp; call ads</b><span>People tap and start a chat or call you.</span></div>
+      <div><b>Lead form ads</b><span>Name and phone, without leaving Instagram.</span></div>
+      <div><b>Nearby customer ads</b><span>Only people within a few km of your shop.</span></div>
+      <div><b>Online sales ads</b><span>Product ads plus reminders for people who didn't buy.</span></div>
+      <div><b>Ad designs &amp; reels</b><span>Images, carousels and short videos.</span></div>
+      <div><b>Also</b><span>Instagram growth · social media · Google Ads · websites</span></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ======================= C ======================= -->
+<div class="opt" id="c">
+<div class="pv"><span>C</span>Hand-marked <small>simple layout with marker circles and handwritten notes</small></div>
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="label">Services</span><h2>What I can do for <span class="underl">your business<svg viewBox="0 0 200 12" preserveAspectRatio="none"><path d="M2 8 C 50 2, 120 12, 198 4" stroke="#F2A20C" stroke-width="5" fill="none" stroke-linecap="round"/></svg></span></h2></div>
+      <p>Plain words, no jargon. If something isn't clear, just WhatsApp me and ask.</p>
+    </div>
+    <div class="c-grid">
+      <div class="c-item">
+        <h3><span class="circled">WhatsApp &amp; call ads<svg viewBox="0 0 200 60" preserveAspectRatio="none"><path d="M10 32 C 8 8, 180 2, 194 26 C 200 50, 40 62, 14 44 C 4 36, 20 14, 60 10" stroke="#C0392B" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></span></h3>
+        <p>People tap your ad and start a WhatsApp chat or call you.</p>
+        <div class="note-r hand">most popular!<svg viewBox="0 0 60 30"><path d="M56 4 C 40 6, 20 12, 6 26 M6 26 L 16 24 M6 26 L 8 16" stroke="#C0392B" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></div>
+      </div>
+      <div class="c-item"><h3>Lead form ads</h3><p>Name and phone number, without the customer leaving Facebook or Instagram.</p></div>
+      <div class="c-item"><h3>Nearby customer ads</h3><p>Only people within a few kilometres of your shop see them. <span class="hand" style="font-size:1.25rem">← great for restaurants &amp; salons</span></p></div>
+      <div class="c-item"><h3>Online sales ads</h3><p>Product ads, plus reminders to people who looked but didn't buy.</p></div>
+      <div class="c-item"><h3>Ad designs &amp; reels</h3><p>Images, carousels and short videos made around your offer.</p></div>
+      <div class="c-item"><h3>Also</h3><p>Instagram growth · social media management · Google Ads · websites</p></div>
+    </div>
+
+    <div style="margin-top:84px"><span class="label">How it works</span><h2>About one week, start to finish</h2></div>
+    <div class="c-steps">
+      <div class="c-step"><span class="hand">Day 1</span><h3>You message me</h3><p>Your business, city and Page or Instagram link.</p></div>
+      <div class="c-step"><span class="hand">Day 2</span><h3>Free audit</h3><p>What's working and what I'd fix. <span class="hand" style="font-size:1.2rem;color:#C0392B">free, really!</span></p></div>
+      <div class="c-step"><span class="hand">Day 3–5</span><h3>Setup &amp; launch</h3><p>Tracking, ad copy and designs, then Meta's review.</p></div>
+      <div class="c-step"><span class="hand">Day 5–7</span><h3>Enquiries start</h3><p>Then a short WhatsApp update every Monday.</p></div>
+    </div>
+    <div class="c-sign"><span class="hand">— Mosa</span><small>I run every campaign myself.</small></div>
+  </div>
+</section>
+</div>
+
+</main>
+</body>
+</html>
