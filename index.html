@@ -21,6 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="apps.css">
 </head>
 <body>
 
@@ -30,6 +31,7 @@
     <nav class="nav-links">
       <a href="#services">Services</a>
       <a href="#work">Sample work</a>
+      <a href="#why">How I work</a>
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
@@ -111,30 +113,69 @@
 
   <!-- SERVICES -->
   <section id="services" class="block">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><span class="label">Services</span><h2>What I can do for your business</h2></div>
-        <p>Start with one service or combine a few. Every campaign is planned around one goal: more customers contacting you.</p>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="label">Services</span><h2>What do you want more of?</h2></div>
+      <p>Tap a goal to see what the result looks like on your phone.</p>
+    </div>
+    <div class="picker" data-picker>
+      <div>
+        <div class="goal-list" role="tablist">
+          <button class="goal-btn" type="button" role="tab"><span class="gi"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5A8.4 8.4 0 1 1 21 11.5z"/></svg></span><div class="gt"><b>More calls &amp; WhatsApp chats</b><span>Click-to-WhatsApp and lead form ads. One tap and the customer is talking to you.</span><small>Good for: Clinics · coaching centres · real estate · services</small></div><span class="chev">›</span></button>
+          <button class="goal-btn" type="button" role="tab"><span class="gi"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div class="gt"><b>More people visiting my shop</b><span>Ads shown only to people near you, so you don't pay for the whole state.</span><small>Good for: Restaurants · salons · gyms · showrooms</small></div><span class="chev">›</span></button>
+          <button class="goal-btn" type="button" role="tab"><span class="gi"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span><div class="gt"><b>More online sales</b><span>Product ads to likely buyers, and reminders to people who looked but didn't buy.</span><small>Good for: Online stores · home food brands · boutiques</small></div><span class="chev">›</span></button>
+          <button class="goal-btn" type="button" role="tab"><span class="gi"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></span><div class="gt"><b>A growing Instagram</b><span>Follower and profile-visit ads aimed at your city and age group.</span><small>Good for: Gyms · cafés · salons · local brands</small></div><span class="chev">›</span></button>
+          <button class="goal-btn" type="button" role="tab"><span class="gi"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span><div class="gt"><b>Ads &amp; posts designed</b><span>Ad images, carousels and short reels made around your offer.</span><small>Good for: Every business running ads</small></div><span class="chev">›</span></button>
+        </div>
+        <p class="also"><b>Also available:</b> Google Ads · Websites &amp; landing pages · Social media management · Tracking setup</p>
       </div>
-      <div class="svc">
-        <div><span class="n">01</span><h3>Lead generation</h3><p>Instant form and website campaigns with filter questions, so you get people who are actually interested.</p></div>
-        <div><span class="n">02</span><h3>Click-to-WhatsApp ads</h3><p>One tap opens a WhatsApp chat with you. Works well for clinics, shops and anyone who sells by talking.</p></div>
-        <div><span class="n">03</span><h3>Local business ads</h3><p>Ads shown only to people within a few kilometres of your shop, clinic or restaurant.</p></div>
-        <div><span class="n">04</span><h3>E-commerce sales</h3><p>Catalogue and shopping ads that show your products to likely buyers and remind people who left without buying.</p></div>
-        <div><span class="n">05</span><h3>Retargeting</h3><p>Reach again the people who visited your website, Page or Instagram but didn't contact you.</p></div>
-        <div><span class="n">06</span><h3>Instagram growth</h3><p>Campaigns for profile visits and followers from your target city and age group, not random accounts.</p></div>
-        <div><span class="n">07</span><h3>Ad images and reels</h3><p>Simple, clear ad designs and short videos made around your offer and your customers.</p></div>
-        <div><span class="n">08</span><h3>Tracking setup</h3><p>Meta Pixel and conversion tracking, so you know which ad brought which enquiry.</p></div>
-      </div>
-
-      <h3 class="svc-sub">Also available</h3>
-      <div class="svc">
-        <div><span class="n">09</span><h3>Social media management</h3><p>A monthly plan of posts for Facebook and Instagram, posted on time, with replies handled.</p></div>
-        <div><span class="n">10</span><h3>Websites and landing pages</h3><p>A fast one-page site or ad landing page, like this one, ready in a few days.</p></div>
-        <div><span class="n">11</span><h3>Google Ads</h3><p>Search and YouTube ads for people already looking for what you offer.</p></div>
+      <div>
+        <div class="phone-stage">
+        <div class="scr-frame wa on">
+          <div class="scr-bar"><span>10:04</span><span class="sb-r"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg><b>4G</b><svg viewBox="0 0 26 12" width="24" height="11"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="wa-head"><span class="back"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></span><div class="pic" style="background:#E17055">P</div><div><b>Priya</b><small>online</small></div><div class="icons"><span><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></span><span><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span></div></div>
+          <div class="wa-body" data-chat="enquiry"></div>
+          <div class="wa-input"><div>Message</div><span><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4"/></svg></span></div>
+        </div>
+<div class="scr-frame mapapp">
+          <div class="scr-bar"><span>11:20</span><span class="sb-r"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg><b>4G</b><svg viewBox="0 0 26 12" width="24" height="11"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="map-search"><span style="display:flex"><svg class="ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><span>Smile Care Dental · 3 km radius</span></div>
+          <div class="map" data-map><div class="park"></div><div class="water"></div><div class="radius"></div><div class="pin"></div></div>
+          <div class="map-card"><div><b>Ad running nearby</b><small>Only people within 3 km see it</small></div><div class="live"><b data-reach>0</b><small>reached today</small></div></div>
+        </div>
+<div class="scr-frame ig">
+          <div class="scr-bar"><span>8:15</span><span class="sb-r"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg><b>4G</b><svg viewBox="0 0 26 12" width="24" height="11"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="ig-top"><div class="ring"><div style="background:#B5651D">AP</div></div><div><b>ammas.pickles</b><small>Sponsored</small></div><span class="dots3">⋯</span></div>
+          <div class="product"><div class="jar"><div class="lid"></div><div class="lbl"><b>Amma's</b>Mango Pickle<small>500 g · homemade</small></div></div><span class="tagp">Mango pickle · ₹349</span><div class="toast" data-orders></div></div>
+          <div class="ig-cta"><span>Shop now</span><span>›</span></div>
+          <div class="ig-acts"><div class="row"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5A8.4 8.4 0 1 1 21 11.5z"/></svg><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span style="margin-left:auto"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span></div><b>842 likes</b></div>
+        </div>
+<div class="scr-frame igp">
+          <div class="scr-bar"><span>7:02</span><span class="sb-r"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg><b>4G</b><svg viewBox="0 0 26 12" width="24" height="11"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="igp-name"><span>fitzone.vizag ✓</span><span>☰</span></div>
+          <div class="igp-row">
+            <div class="ring" style="width:62px;height:62px;border-radius:50%;padding:2px;background:linear-gradient(45deg,#F9CE34,#EE2A7B,#6228D7)"><div style="width:100%;height:100%;border-radius:50%;border:2px solid #fff;background:#13213C;color:#F2A20C;display:grid;place-items:center;font-weight:800">FZ</div></div>
+            <div class="igp-stats"><div><b>86</b><small>posts</small></div><div><b data-followers>1,240</b><small>followers</small><span class="up"></span></div><div><b>312</b><small>following</small></div></div>
+          </div>
+          <div class="igp-bio"><b>FitZone Gym · Vizag</b>Strength · Zumba · Personal training<br>📍 MVP Colony</div>
+          <div class="igp-btn">Message</div>
+          <div class="igp-grid"><div class="tile" style="background:#F2A20C">NEW<br>BATCH<small>6 AM</small></div><div class="tile" style="background:#13213C;color:#F2A20C">ZUMBA<small>Sat · Sun</small></div><div class="tile" style="background:#E17055">50%<br>OFF<small>1st month</small></div><div class="tile" style="background:#2A3756">💪<small>Transformation</small></div><div class="tile" style="background:#FFD98A;color:#13213C">FREE<br>TRIAL<small>3 days</small></div><div class="tile" style="background:#1FA855">▶<small>Reel</small></div></div>
+        </div>
+<div class="scr-frame editor" data-editor>
+          <div class="scr-bar"><span>3:40</span><span class="sb-r"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg><b>4G</b><svg viewBox="0 0 26 12" width="24" height="11"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="ed-top"><b>Ad designs</b><small>4 designs · 1080 × 1080</small><span>Share</span></div>
+          <div class="ed-body">
+            <div class="ed-side"><div><i>▦</i>Layouts</div><div><i>T</i>Text</div><div><i>▣</i>Photos</div><div><i>⇪</i>Upload</div></div>
+            <div><div class="ed-canvas"><div class="art" style="background-image:url(work/sample-dental.jpg)"></div></div>
+              <div class="ed-pages"><div class="on" style="background-image:url(work/sample-dental.jpg)"></div><div style="background-image:url(work/sample-coaching.jpg)"></div><div style="background-image:url(work/sample-restaurant.jpg)"></div><div style="background-image:url(work/sample-realestate.jpg)"></div></div></div>
+          </div>
+        </div>
+        </div>
+        <span class="example-tag">Example screens with made-up businesses</span>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- SAMPLE WORK -->
   <section id="work" class="block tint">
@@ -152,51 +193,89 @@
     </div>
   </section>
 
-  <!-- INDUSTRIES -->
-  <section class="block">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><span class="label">Who I work with</span><h2>Businesses that live on enquiries</h2></div>
-        <p>If your customers usually call, WhatsApp or walk in before they buy, Meta ads can work well for you.</p>
-      </div>
-      <div class="tags">
-        <span>Clinics &amp; dentists</span><span>Coaching centres</span><span>Schools &amp; colleges</span><span>Restaurants &amp; cafés</span>
-        <span>Real estate</span><span>Gyms &amp; salons</span><span>Boutiques &amp; showrooms</span><span>Online stores</span>
-        <span>Interior designers</span><span>Travel agents</span><span>Local service businesses</span>
-      </div>
-    </div>
-  </section>
-
   <!-- WHY -->
-  <section class="block tint">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><span class="label">How I work</span><h2>No lock-ins, no confusing reports</h2></div>
-        <p>You should always know where your money is going and be free to leave if it isn't working.</p>
-      </div>
-      <div class="why">
-        <div><h3>You own it all</h3><p>The ad account, Page and data stay in your name. You pay Meta directly from your card or UPI.</p></div>
-        <div><h3>Weekly update</h3><p>A short WhatsApp message every week: money spent, enquiries, cost per enquiry, next change.</p></div>
-        <div><h3>Month to month</h3><p>No 6-month contracts. If it's not working for you, you can stop.</p></div>
-        <div><h3>Talk to me directly</h3><p>You deal with the person running your ads, not a sales team.</p></div>
-      </div>
+  <section id="why" class="block tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="label">How I work</span><h2>Every Monday, one simple message</h2></div>
+      <p>No 20-page PDF. What you spent, what came back and what changes next, on WhatsApp.</p>
     </div>
-  </section>
+    <div class="work-grid">
+      <div>
+        <div class="scr-frame wa">
+          <div class="scr-bar"><span>9:42</span><span class="sb-r"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg><b>4G</b><svg viewBox="0 0 26 12" width="24" height="11"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="wa-head"><span class="back"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></span><div class="pic" style="background:#13213C;color:#F2A20C">M</div><div><b>Mosa Digital</b><small>online</small></div><div class="icons"><span><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></span><span><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span></div></div>
+          <div class="wa-body" data-chat="report"></div>
+          <div class="wa-input"><div>Message</div><span><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4"/></svg></span></div>
+        </div>
+        <span class="example-tag">Example weekly update</span>
+      </div>
+      <table class="compare">
+        <thead><tr><th></th><th class="me">Mosa Digital</th><th>Typical agency</th></tr></thead>
+        <tbody>
+          <tr><td>Who owns the ad account</td><td class="me y">You do, in your name</td><td class="n">Often the agency</td></tr>
+          <tr><td>Contract</td><td class="me y">Month to month</td><td class="n">3–6 month lock-in</td></tr>
+          <tr><td>Reports</td><td class="me y">Weekly, on WhatsApp, in plain words</td><td class="n">Monthly PDF full of jargon</td></tr>
+          <tr><td>Who you talk to</td><td class="me y">The person running your ads</td><td class="n">An account manager</td></tr>
+          <tr><td>Ad budget</td><td class="me y">Paid by you directly to Meta</td><td class="n">Sometimes routed through the agency</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
 
   <!-- HOW -->
   <section id="how" class="block">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><span class="label">How it works</span><h2>From first message to first enquiries</h2></div>
-        <p>Most campaigns are live within 5–7 days of our first chat.</p>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="label">How it works</span><h2>Live in about a week</h2></div>
+      <p>From your first message to your first enquiries.</p>
+    </div>
+    <div class="flow">
+      <div class="flow-card">
+        <div class="scr-frame wa">
+          <div class="scr-bar"><span>6:13 pm</span><span class="sb-r"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg><b>4G</b><svg viewBox="0 0 26 12" width="24" height="11"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="wa-head"><span class="back"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></span><div class="pic" style="background:#13213C;color:#F2A20C">M</div><div><b>Mosa Digital</b><small>online</small></div><div class="icons"><span><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></span><span><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span></div></div>
+          <div class="wa-body" data-chat="start"></div>
+          <div class="wa-input"><div>Message</div><span><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4"/></svg></span></div>
+        </div>
+        <span class="flow-when">Day 1</span><h3>You message me</h3><p>Send your business, city and Page or Instagram link.</p>
       </div>
-      <div class="steps">
-        <div class="step"><h3>Free audit</h3><p>You send your Page or website. I check your current setup and tell you what I'd change, with no obligation.</p></div>
-        <div class="step"><h3>Setup and launch</h3><p>You give me partner access. I set up tracking, write the ads, make the creatives and launch.</p></div>
-        <div class="step"><h3>Improve every week</h3><p>I pause what doesn't work, put more budget into what does, and send you a weekly update.</p></div>
+      <div class="flow-card">
+        <div class="scr-frame doc" data-audit>
+          <div class="scr-bar"><span>11:30</span><span class="sb-r"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg><b>4G</b><svg viewBox="0 0 26 12" width="24" height="11"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="doc-top"><span class="ic">PDF</span>Free ads audit.pdf</div>
+          <div class="doc-page">
+            <h4>Bright Future Academy</h4><small>Ads audit · prepared by Mosa Digital</small>
+            <div class="fix"><i>✕</i>Only boosted posts. No lead or WhatsApp campaign.</div>
+            <div class="fix"><i>✕</i>No tracking, so you can't tell which post brought students.</div>
+            <div class="fix"><i>✕</i>Instagram bio has no WhatsApp link.</div>
+            <div class="fix ok"><i>✓</i>Great student results. Use them in the ads.</div>
+          </div>
+        </div>
+        <span class="flow-when">Day 2</span><h3>Free audit</h3><p>A short list of what's working and what I'd fix. No obligation.</p>
+      </div>
+      <div class="flow-card">
+        <div class="scr-frame am" data-ads>
+          <div class="scr-bar"><span>4:05</span><span class="sb-r"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg><b>4G</b><svg viewBox="0 0 26 12" width="24" height="11"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="am-top"><span class="lg">∞</span>Ads Manager</div>
+          <div class="am-tabs"><span class="on">Campaigns</span><span>Ad sets</span><span>Ads</span></div>
+          <div class="am-row"><div class="tog"></div><div>Admissions · Lead form<small>Guntur + 15 km · ₹600/day</small></div><span class="status review">In review</span></div>
+          <div class="am-row"><div class="tog"></div><div>Demo class · WhatsApp<small>Parents 35–50 · ₹400/day</small></div><span class="status review">In review</span></div>
+          <div class="am-row"><div class="tog"></div><div>Retargeting · Page visitors<small>Last 30 days · ₹200/day</small></div><span class="status review">In review</span></div>
+        </div>
+        <span class="flow-when">Day 3–5</span><h3>Setup and launch</h3><p>Tracking, ad copy and designs, then sent for Meta's review.</p>
+      </div>
+      <div class="flow-card">
+        <div class="scr-frame lock">
+          <div class="clock">9:41</div><div class="dt">Thursday, 17 December</div>
+          <div data-lock></div>
+        </div>
+        <span class="flow-when">Day 5–7</span><h3>Enquiries start</h3><p>Leads and WhatsApp messages arrive. I improve it every week.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- PRICING -->
   <section id="pricing" class="block">
@@ -208,13 +287,18 @@
           <p>Every business needs something different, so I don't sell fixed packages. After the audit I send you one clear monthly price in writing. Your ad budget is separate and goes straight to Meta or Google.</p>
           <a class="btn" href="#audit">Get my free audit</a>
         </div>
-        <ul>
-          <li>Free audit, no obligation</li>
-          <li>One fixed monthly fee, agreed in writing</li>
-          <li>Ad budget paid by you directly to Meta or Google</li>
-          <li>Start with a small budget and grow when results come</li>
-          <li>Stop anytime</li>
-        </ul>
+        <div class="receipt">
+          <div class="r-head"><b>MOSA DIGITAL</b><span>Meta ads · India</span><span>mosadigital.github.io</span></div>
+          <div class="r-meta"><span>Bill no. 0001</span><span>Customer: You</span></div>
+          <div class="r-row"><span>Free ads audit</span><b>₹0</b></div>
+          <div class="r-row"><span>Setup &amp; tracking</span><b>Included</b></div>
+          <div class="r-row"><span>Monthly management<small>One fixed fee, in writing</small></span><b>Quoted</b></div>
+          <div class="r-row"><span>Ad budget<small>Paid by you directly to Meta</small></span><b>Your choice</b></div>
+          <div class="r-row"><span>Contract</span><b>Month to month</b></div>
+          <div class="r-row"><span>Cancellation fee</span><b>₹0</b></div>
+          <div class="r-total"><span>To start today</span><b>₹0</b></div>
+          <div class="r-foot">Thank you! Your phone should start ringing soon.<div class="r-bar"></div></div>
+        </div>
       </div>
     </div>
   </section>
@@ -321,5 +405,6 @@
     window.open('https://wa.me/919347579472?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
 </script>
+<script src="apps.js"></script>
 </body>
 </html>
